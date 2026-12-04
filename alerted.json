@@ -1,68 +1,52 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stocks": {
+    "EHGO": {
+      "count": 1,
+      "premarket": false,
+      "hod": 4.469900131225586,
+      "open_alerted": true
+    },
+    "OFAL": {
+      "count": 1,
+      "premarket": false,
+      "hod": 2.6700000762939453,
+      "open_alerted": true
+    },
+    "BYND": {
+      "count": 1,
+      "premarket": false,
+      "early": true,
+      "hod": 8.5,
+      "open_alerted": true
+    },
+    "GUER": {
+      "count": 1,
+      "premarket": false,
+      "early": true,
+      "hod": 8.449999809265137,
+      "open_alerted": true
+    },
+    "BBW": {
+      "count": 0,
+      "premarket": false,
+      "early": true
+    },
     "_meta": {
-      "pm_summary": true,
-      "open_summary": true
+      "open_summary": true,
+      "pm_summary": true
     },
-    "ISPC": {
-      "count": 2,
+    "IDAI": {
+      "count": 0,
       "premarket": false,
-      "hod": 3.815000057220459,
-      "open_alerted": true
+      "early": true
     },
-    "BIAF": {
-      "count": 3,
-      "premarket": false,
-      "hod": 3.059999942779541,
-      "open_alerted": true
-    },
-    "LINK": {
-      "count": 3,
-      "premarket": false,
-      "hod": 4.039999961853027,
-      "open_alerted": true
-    },
-    "GIXI": {
-      "count": 1,
-      "premarket": false,
-      "hod": 5.949900150299072,
-      "open_alerted": true
-    },
-    "COSM": {
+    "FOFO": {
       "count": 1,
       "premarket": false,
       "early": true,
-      "hod": 3.069999933242798,
+      "hod": 3.6500000953674316,
       "open_alerted": true
-    },
-    "EZGO": {
-      "count": 0,
-      "premarket": false,
-      "early": true
-    },
-    "JSPR": {
-      "count": 0,
-      "premarket": false,
-      "early": true
-    },
-    "CYAB": {
-      "count": 1,
-      "premarket": false,
-      "early": true,
-      "hod": 2.389899969100952,
-      "open_alerted": true
-    },
-    "WQEY": {
-      "count": 2,
-      "premarket": false,
-      "hod": 11.741000175476074,
-      "open_alerted": true
-    },
-    "WAVE": {
-      "count": 0,
-      "premarket": false,
-      "early": true
     }
   }
 }
