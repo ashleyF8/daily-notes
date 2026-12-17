@@ -1,21 +1,61 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "stocks": {
-    "HCAI": {
+    "OCC": {
       "count": 1,
       "premarket": false,
-      "hod": 4.329999923706055,
+      "hod": 14.239999771118164,
       "open_alerted": true
     },
-    "YMAT": {
+    "MLGO": {
+      "count": 2,
+      "premarket": false,
+      "hod": 2.5899999141693115,
+      "open_alerted": true
+    },
+    "SKIL": {
       "count": 1,
       "premarket": false,
-      "hod": 2.2200000286102295,
+      "hod": 5.440000057220459,
+      "open_alerted": true
+    },
+    "SMXT": {
+      "count": 1,
+      "premarket": false,
+      "hod": 10.697999954223633,
       "open_alerted": true
     },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
+    },
+    "XBP": {
+      "count": 1,
+      "premarket": false,
+      "hod": 2.9100000858306885,
+      "open_alerted": true
+    },
+    "WIMI": {
+      "count": 3,
+      "premarket": false,
+      "hod": 2.5199999809265137,
+      "open_alerted": true
+    },
+    "CULP": {
+      "count": 0,
+      "premarket": false,
+      "early": true
+    },
+    "VBIO": {
+      "count": 2,
+      "premarket": false,
+      "hod": 2.3299999237060547,
+      "open_alerted": true
+    },
+    "JILL": {
+      "count": 0,
+      "premarket": false,
+      "early": true
     }
   }
 }
