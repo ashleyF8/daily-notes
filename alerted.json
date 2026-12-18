@@ -1,61 +1,57 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stocks": {
-    "OCC": {
+    "JUNS": {
       "count": 1,
       "premarket": false,
-      "hod": 14.239999771118164,
+      "hod": 4.519999980926514,
       "open_alerted": true
     },
-    "MLGO": {
+    "TKLF": {
+      "count": 1,
+      "premarket": false,
+      "hod": 2.640000104904175,
+      "open_alerted": true
+    },
+    "CGTL": {
+      "count": 1,
+      "premarket": false,
+      "hod": 2.3399999141693115,
+      "open_alerted": true
+    },
+    "GMHS": {
+      "count": 1,
+      "premarket": false,
+      "hod": 8.0,
+      "open_alerted": true
+    },
+    "WIMI": {
       "count": 2,
       "premarket": false,
-      "hod": 2.5899999141693115,
+      "hod": 2.859999895095825,
       "open_alerted": true
     },
-    "SKIL": {
-      "count": 1,
+    "BBGI": {
+      "count": 0,
       "premarket": false,
-      "hod": 5.440000057220459,
-      "open_alerted": true
-    },
-    "SMXT": {
-      "count": 1,
-      "premarket": false,
-      "hod": 10.697999954223633,
-      "open_alerted": true
+      "early": true
     },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
     },
-    "XBP": {
+    "DTST": {
       "count": 1,
       "premarket": false,
-      "hod": 2.9100000858306885,
+      "early": true,
+      "hod": 2.369800090789795,
       "open_alerted": true
     },
-    "WIMI": {
-      "count": 3,
-      "premarket": false,
-      "hod": 2.5199999809265137,
-      "open_alerted": true
-    },
-    "CULP": {
-      "count": 0,
-      "premarket": false,
-      "early": true
-    },
-    "VBIO": {
+    "BDRX": {
       "count": 2,
       "premarket": false,
-      "hod": 2.3299999237060547,
+      "hod": 2.9600000381469727,
       "open_alerted": true
-    },
-    "JILL": {
-      "count": 0,
-      "premarket": false,
-      "early": true
     }
   }
 }
