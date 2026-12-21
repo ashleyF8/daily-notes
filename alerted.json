@@ -1,37 +1,19 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "stocks": {
-    "JUNS": {
+    "CSBR": {
       "count": 1,
       "premarket": false,
-      "hod": 4.519999980926514,
+      "hod": 18.030000686645508,
       "open_alerted": true
     },
-    "TKLF": {
+    "JAGX": {
       "count": 1,
       "premarket": false,
-      "hod": 2.640000104904175,
+      "hod": 10.729999542236328,
       "open_alerted": true
     },
-    "CGTL": {
-      "count": 1,
-      "premarket": false,
-      "hod": 2.3399999141693115,
-      "open_alerted": true
-    },
-    "GMHS": {
-      "count": 1,
-      "premarket": false,
-      "hod": 8.0,
-      "open_alerted": true
-    },
-    "WIMI": {
-      "count": 2,
-      "premarket": false,
-      "hod": 2.859999895095825,
-      "open_alerted": true
-    },
-    "BBGI": {
+    "PRZO": {
       "count": 0,
       "premarket": false,
       "early": true
@@ -39,19 +21,6 @@
     "_meta": {
       "open_summary": true,
       "pm_summary": true
-    },
-    "DTST": {
-      "count": 1,
-      "premarket": false,
-      "early": true,
-      "hod": 2.369800090789795,
-      "open_alerted": true
-    },
-    "BDRX": {
-      "count": 2,
-      "premarket": false,
-      "hod": 2.9600000381469727,
-      "open_alerted": true
     }
   }
 }
