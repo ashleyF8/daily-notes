@@ -1,25 +1,19 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stocks": {
-    "VBIO": {
-      "count": 1,
+    "HTCR": {
+      "count": 2,
       "premarket": false,
-      "hod": 2.380000114440918,
+      "hod": 2.839900016784668,
       "open_alerted": true
     },
-    "DFSC": {
+    "PRZO": {
       "count": 1,
       "premarket": false,
-      "hod": 8.680000305175781,
+      "hod": 2.9000000953674316,
       "open_alerted": true
     },
-    "WYY": {
-      "count": 1,
-      "premarket": false,
-      "hod": 12.260000228881836,
-      "open_alerted": true
-    },
-    "MDXH": {
+    "CLRO": {
       "count": 0,
       "premarket": false,
       "early": true
@@ -28,7 +22,7 @@
       "open_summary": true,
       "pm_summary": true
     },
-    "RFIL": {
+    "AIIO": {
       "count": 0,
       "premarket": false,
       "early": true
