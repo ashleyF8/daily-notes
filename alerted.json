@@ -1,31 +1,15 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stocks": {
-    "HTCR": {
-      "count": 2,
-      "premarket": false,
-      "hod": 2.839900016784668,
-      "open_alerted": true
-    },
-    "PRZO": {
+    "EHGO": {
       "count": 1,
       "premarket": false,
-      "hod": 2.9000000953674316,
+      "hod": 4.039999961853027,
       "open_alerted": true
-    },
-    "CLRO": {
-      "count": 0,
-      "premarket": false,
-      "early": true
     },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
-    },
-    "AIIO": {
-      "count": 0,
-      "premarket": false,
-      "early": true
     }
   }
 }
