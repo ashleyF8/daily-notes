@@ -1,12 +1,6 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stocks": {
-    "EHGO": {
-      "count": 1,
-      "premarket": false,
-      "hod": 4.039999961853027,
-      "open_alerted": true
-    },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
