@@ -1,14 +1,40 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stocks": {
-    "ONMD": {
-      "count": 0,
+    "DFLI": {
+      "count": 1,
       "premarket": false,
-      "early": true
+      "hod": 5.900000095367432,
+      "open_alerted": true
+    },
+    "SGLY": {
+      "count": 1,
+      "premarket": false,
+      "hod": 9.449999809265137,
+      "open_alerted": true
     },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
+    },
+    "CYCU": {
+      "count": 3,
+      "premarket": false,
+      "hod": 2.3499999046325684,
+      "open_alerted": true
+    },
+    "UZX": {
+      "count": 1,
+      "premarket": false,
+      "early": true,
+      "hod": 3.5199999809265137,
+      "open_alerted": true
+    },
+    "EIGQ": {
+      "count": 1,
+      "premarket": false,
+      "hod": 8.495400428771973,
+      "open_alerted": true
     }
   }
 }
