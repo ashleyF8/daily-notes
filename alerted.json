@@ -1,40 +1,38 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stocks": {
+    "APVO": {
+      "count": 1,
+      "premarket": false,
+      "hod": 4.399899959564209,
+      "open_alerted": true
+    },
     "DFLI": {
       "count": 1,
       "premarket": false,
-      "hod": 5.900000095367432,
+      "hod": 5.679999828338623,
       "open_alerted": true
     },
-    "SGLY": {
+    "SQNS": {
       "count": 1,
       "premarket": false,
-      "hod": 9.449999809265137,
+      "hod": 2.45989990234375,
       "open_alerted": true
     },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
     },
-    "CYCU": {
-      "count": 3,
-      "premarket": false,
-      "hod": 2.3499999046325684,
-      "open_alerted": true
-    },
-    "UZX": {
+    "CPOP": {
       "count": 1,
       "premarket": false,
-      "early": true,
-      "hod": 3.5199999809265137,
+      "hod": 4.929999828338623,
       "open_alerted": true
     },
-    "EIGQ": {
-      "count": 1,
+    "INCR": {
+      "count": 0,
       "premarket": false,
-      "hod": 8.495400428771973,
-      "open_alerted": true
+      "early": true
     }
   }
 }
