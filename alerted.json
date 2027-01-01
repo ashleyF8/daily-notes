@@ -1,38 +1,14 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stocks": {
-    "APVO": {
-      "count": 1,
+    "BODI": {
+      "count": 0,
       "premarket": false,
-      "hod": 4.399899959564209,
-      "open_alerted": true
-    },
-    "DFLI": {
-      "count": 1,
-      "premarket": false,
-      "hod": 5.679999828338623,
-      "open_alerted": true
-    },
-    "SQNS": {
-      "count": 1,
-      "premarket": false,
-      "hod": 2.45989990234375,
-      "open_alerted": true
+      "early": true
     },
     "_meta": {
       "open_summary": true,
       "pm_summary": true
-    },
-    "CPOP": {
-      "count": 1,
-      "premarket": false,
-      "hod": 4.929999828338623,
-      "open_alerted": true
-    },
-    "INCR": {
-      "count": 0,
-      "premarket": false,
-      "early": true
     }
   }
 }
